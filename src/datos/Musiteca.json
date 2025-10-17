@@ -1,0 +1,111 @@
+{
+  "artistas": [
+    {
+      "nombre": "Bad Bunny",
+      "tipo": "Solista",
+      "pais": "Puerto Rico",
+      "canciones": [
+        {
+          "titulo": "Callaita",
+          "duracion": "4:12",
+          "año": "2019",
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "Titi me preguntó",
+          "duracion": "4:04",
+          "año": "2022",
+          "genero": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "nombre": "Feid",
+      "tipo": "Solista",
+      "pais": "Colombia",
+      "canciones": [
+        {
+          "titulo": "Amor de mi vida",
+          "duracion": "3:11",
+          "año": "2021",
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "La Pasamos cabrón",
+          "duracion": "3:49",
+          "año": "2021",
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "Si tu supieras",
+          "duracion": "3:16",
+          "año": "2021",
+          "genero": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "nombre": "Karol G",
+      "tipo": "Solista",
+      "pais": "Colombia",
+      "canciones": [
+        {
+          "titulo": "Ay Dios mio",
+          "duracion": "3:13",
+          "año": "2021",
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "Bichota",
+          "duracion": "2:57",
+          "año": "2020",
+          "genero": "Reggaeton"
+        },
+        {
+          "titulo": "Sejodioto",
+          "duracion": "3:07",
+          "año": "2021",
+          "genero": "Reggaeton"
+        }
+      ]
+    },
+    {
+      "nombre": "Pol Granch",
+      "tipo": "Solista",
+      "pais": "España",
+      "canciones": [
+        {
+          "titulo": "Desastre",
+          "duracion": "3:00",
+          "año": "2019",
+          "genero": "Pop"
+        }, 
+        {
+          "titulo": "Chocolatito",
+          "duracion": "3:00",
+          "año": "2020",
+          "genero": "Pop"
+        }
+      ]
+    },
+    {
+      "nombre": "Johnny Huynh",
+      "tipo": "Solista",
+      "pais": "EEUU",
+      "canciones": [
+        {
+          "titulo": "Red Rose",
+          "duracion": "2:50",
+          "año": "2025",
+          "genero": "Pop"
+        },
+        {
+          "titulo": "Lock Me Out",
+          "duracion": "2:55",
+          "año": "2025",
+          "genero": "Pop"
+        }
+      ]
+    }
+  ]
+}
